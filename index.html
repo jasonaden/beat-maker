@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beat Maker 🎵</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>🎵 BEAT MAKER</h1>
+    </header>
+
+    <div class="controls">
+      <div class="transport">
+        <button id="playBtn" class="btn btn-play" title="Play/Pause">▶</button>
+        <button id="stopBtn" class="btn btn-stop" title="Stop">⏹</button>
+      </div>
+      <div class="tempo-control">
+        <label for="tempoSlider">BPM</label>
+        <input type="range" id="tempoSlider" min="60" max="180" value="120">
+        <span id="tempoValue">120</span>
+      </div>
+      <div class="volume-control">
+        <label for="volumeSlider">VOL</label>
+        <input type="range" id="volumeSlider" min="0" max="100" value="80">
+      </div>
+    </div>
+
+    <div class="grid-container">
+      <div class="step-numbers">
+        <div class="label-spacer"></div>
+        <div class="steps-row" id="stepNumbers"></div>
+      </div>
+      <div class="grid-wrapper">
+        <div class="track-labels" id="trackLabels"></div>
+        <div class="grid" id="grid"></div>
+      </div>
+      <div class="playhead-track">
+        <div class="label-spacer"></div>
+        <div class="playhead-row">
+          <div class="playhead" id="playhead"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="presets-section">
+      <div class="preset-buttons">
+        <button class="btn btn-preset" data-preset="lofi">Lo-fi Study</button>
+        <button class="btn btn-preset" data-preset="hype">Hype Intro</button>
+        <button class="btn btn-preset" data-preset="chill">Chill Vibes</button>
+      </div>
+      <div class="action-buttons">
+        <button id="clearBtn" class="btn btn-clear">Clear</button>
+        <button id="exportBtn" class="btn btn-export">Export WAV</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/tone@14.7.77/build/Tone.js"></script>
+  <script src="presets.js"></script>
+  <script src="audio.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
